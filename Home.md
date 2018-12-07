@@ -1,4 +1,4 @@
-# ROS_MITSUBISH
+### Comandos de utilização do pacote ros_mitsubishi
 
 - Comando para executar movimentação das juntas: 
 ```
