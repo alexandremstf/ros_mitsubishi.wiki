@@ -1,6 +1,16 @@
 # ROS_MITSUBISH
 
-- Comando de movimentação de juntas: 
+- Comando para executar movimentação das juntas: 
 ```
-rosrun ros-mitsubish moveJoint
+rosrun ros_mitsubishi JointMovementListener.py
 ``` 
+
+- Comando para executar movimentação cartesiana
+```
+rosrun ros_mitsubishi CartesianMovementListener.py
+```
+
+- Comando para executar pacote do kinect xbox 360
+```
+roslaunch freenect_launch freenect.launch
+```
